@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Crash Nitro Kart 8 Deluxe",
+    "price": 50.0,
+    "image": "imagenes/10.jpeg",
+    "platform": "Nintendo Switch"
+  },
+  {
+    "id": 2,
+    "name": "Luigi's Mansion 3",
+    "price": 50.0,
+    "image": "imagenes/11.jpeg",
+    "platform": "Nintendo Switch"
+  },
+  {
+    "id": 3,
+    "name": "Crash Bandicoot",
+    "price": 50.0,
+    "image": "imagenes/12.jpeg",
+    "platform": "Nintendo Switch"
+  }
+]
